@@ -4,6 +4,6 @@ What you need:
 
 * [Tinywhoop class](https://www.multigp.com/class-specifications/)  FPV racing drone
 * Radio Control
-    *[Taranis-Q-X7](https://www.banggood.com/FrSky-ACCST-Taranis-Q-X7-2_4GHz-16CH-Transmitter-White-Black-p-1112717.html)
+    * [Taranis-Q-X7](https://www.banggood.com/FrSky-ACCST-Taranis-Q-X7-2_4GHz-16CH-Transmitter-White-Black-p-1112717.html)
 * FPV Goggles
-* We have experience with the [FXT MARVEL VISION](https://www.tinywhoop.com/collections/fpv-gear/products/fxt-marvel-vision-2-in-1-32ch-5-8ghz-fpv-goggles-screen?variant=23752591617)
+    * We have experience with the [FXT MARVEL VISION](https://www.tinywhoop.com/collections/fpv-gear/products/fxt-marvel-vision-2-in-1-32ch-5-8ghz-fpv-goggles-screen?variant=23752591617)
