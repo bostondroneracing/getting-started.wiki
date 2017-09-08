@@ -1,4 +1,4 @@
-There are a few parts you *must* have when building your own drone. Through our experience we havn't seen any other better options. 
+There are a few parts you *must* have when building your own drone. Through our experience we haven't seen any other better options. 
 
 * Frame: [NewBeedrone Cockroach Frame](https://newbeedrone.com/products/cockroach-super-durable-frame)
 * Power cable: [JST PH-2.0](https://micro-motor-warehouse.com/products/jst-ph-2-0-pigtail)
