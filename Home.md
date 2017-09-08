@@ -1,4 +1,4 @@
-For information on anything drone related read [Oscar Liang](https://oscarliang.com/tag/beginners) he has everything from tutorials to reviews.
+For information on anything drone related read [Oscar Liang](https://oscarliang.com/tag/beginners) he has everything from tutorials to reviews. Also the TinyWhoop [subreddit](https://www.reddit.com/r/TinyWhoop/) has a lot of good information.
 
 What you need to get started:
 
