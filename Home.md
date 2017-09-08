@@ -5,3 +5,5 @@ What you need:
 * [Tinywhoop class](https://www.multigp.com/class-specifications/)  FPV racing drone
 * Radio Control
 * FPV Goggles
+* We have experience with the [FXT MARVEL VISION]
+(https://www.tinywhoop.com/collections/fpv-gear/products/fxt-marvel-vision-2-in-1-32ch-5-8ghz-fpv-goggles-screen?variant=23752591617)
