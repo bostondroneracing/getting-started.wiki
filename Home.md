@@ -1,6 +1,6 @@
 For information on anything drone related read [Oscar Liang](https://oscarliang.com/tag/beginners) he has everything from tutorials to reviews.
 
-What you need:
+What you need to get started:
 
 * [Tinywhoop class](https://www.multigp.com/class-specifications/)  FPV racing drone
 * Radio Control
