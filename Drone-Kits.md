@@ -17,6 +17,3 @@ This build has been tested and known to work well.
 ## Optional
 * Carbon fiber brace: BetaFPV https://www.amazon.com/gp/product/B06Y2D7QZX/ref=oh_aui_search_detailpage?ie=UTF8&psc=1
 
-
-# 3D Printing Instructions
-1. Go to the EPIC 3D print form [here](http://people.bu.edu/karam/3D/)
