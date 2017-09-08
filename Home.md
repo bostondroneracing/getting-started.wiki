@@ -1,1 +1,1 @@
-Welcome to the getting-started wiki!
+For information on anything drone related read [Oscar Liang](https://oscarliang.com/) he has everything from tutorials to reviews.
