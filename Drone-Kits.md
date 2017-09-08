@@ -1,3 +1,12 @@
+There are a few parts you *must* have when building your own drone. Through our experience we havn't seen any other better options. 
+
+* Frame: [NewBeedrone Cockroach Frame](https://newbeedrone.com/products/cockroach-super-durable-frame)
+* Power cable: [JST PH-2.0](https://micro-motor-warehouse.com/products/jst-ph-2-0-pigtail)
+* Batteries: High voltage (HV) LiPo batteries 
+
+## Motor-Battery-Prop combinations
+Read [this](https://micro-motor-warehouse.com/collections/tinywhoop) from Micro Motor House on which motors to choose for what type of flying your want.
+
 # Wil's Build
 This build has been tested and known to work well.
 
