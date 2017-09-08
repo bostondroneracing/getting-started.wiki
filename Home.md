@@ -9,3 +9,5 @@ What you need:
     * We have good experience with the [FXT MARVEL VISION](https://www.tinywhoop.com/collections/fpv-gear/products/fxt-marvel-vision-2-in-1-32ch-5-8ghz-fpv-goggles-screen?variant=23752591617)
 * Charger
     * Make sure it can charge HV LiPo batteries like this [one](https://www.amazon.com/gp/product/B00T3RKONE/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
+* Parellel Charging board, like [this](https://www.amazon.com/Makerfire-Battery-Charging-Board-JST-PH/dp/B06XCLQ3NQ/ref=sr_1_fkmr0_3?s=toys-and-games&ie=UTF8&qid=1504835349&sr=1-3-fkmr0&keywords=parrell+charger+ph2.0) one. Make sure it will take PH2.0 connectors!
+    
