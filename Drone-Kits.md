@@ -13,7 +13,7 @@ This build has been tested and known to work well.
 
 ## Purchasable
 * Frame: [NewBeedrone Cockroach Frame](https://newbeedrone.com/products/cockroach-super-durable-frame)
-* Flight controller: [NewBeeDrone BeeBrainv1](https://newbeedrone.com/products/the-beebrain-v-1-cleanflight-betaflight-compatible-flight-control-for-the-tinywhoop-inductrix-quad)
+* Flight controller: FrSky Compatible [NewBeeDrone BeeBrainv1](https://newbeedrone.com/products/the-beebrain-v-1-cleanflight-betaflight-compatible-flight-control-for-the-tinywhoop-inductrix-quad)
 * Motors: [Micro Motor Warehouse 0615 Insanes](https://micro-motor-warehouse.com/collections/all-motors/products/cl-0615-19)
 * Batteries: [MyLiPo HV 255mah](https://micro-motor-warehouse.com/collections/batteries/products/mylipo-hv-255mah-25c-1s-high-voltage-ph2)
 * Power cable: [JST PH-2.0](https://micro-motor-warehouse.com/products/jst-ph-2-0-pigtail)
