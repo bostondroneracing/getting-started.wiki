@@ -21,7 +21,9 @@ This build has been tested and known to work well.
 * Camera/VTX: [Crazypony detachable](https://www.amazon.com/gp/product/B072L21RPL/ref=oh_aui_search_detailpage?ie=UTF8&psc=1) Select Size: 14mm*12mm, the picture should be of the camera and VTX separated.
 * Canopy: [Stingray](https://www.tinywhoop.com/collections/canopies/products/copy-of-stingray-skin-color-canopies)
 * Canopy: [BetaFPV](https://www.amazon.com/gp/product/B072FW3PV4/ref=oh_aui_detailpage_o02_s01?ie=UTF8&psc=1)
-    While this is cheaper than the Stingray, it's much more difficult to attach to the Cockroach frame. In theory, you can attach it with the small screws that hold the Whoop FC onto the frame.
+    
+    While this is cheaper than the Stingray, it's much more difficult to attach to the Cockroach frame. You can  attach it with the small screws that hold the Whoop FC onto the frame, but I thought it was easier to poke holes in it and use zip ties to hold it onto the frame.
+
 ## Printable (see below)
 * Camera Mount: [Wil's BeeSnapMount](https://github.com/bostondroneracing/camera-mounts/blob/master/build/bee-camera-mount_2060-v2.stl)
 * VTX: [Wil's Crazypony VTX Mount]()
