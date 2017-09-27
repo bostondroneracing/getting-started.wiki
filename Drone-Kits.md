@@ -57,6 +57,7 @@ Total: $117 excluding batteries
 * Flight controllers
     * [Racerstar F3D8 16X16mm Micro F3 Flight Control Board Built-in 8CH SBUS Receiver for Frsky X9D Plus](https://www.banggood.com/Racerstar-F3D8-16X16mm-Micro-F3-Flight-Control-Board-Built-in-8CH-SUBS-Receiver-for-Frsky-X9D-Plus-p-1136734.html?rmmds=search) - $16
     * [Furious FPV Racewhoop Smallest Brushless FC](http://furiousfpv.com/product_info.php?products_id=205) - $35
+    * [Super_S 16*16mm Betaflight STM32F4 F4 Flight Controller Integrated with OSD BEC](https://www.banggood.com/Super_S-1616mm-Betaflight-STM32F4-F4-Flight-Controller-Integrated-with-OSD-BEC-p-1151474.html?rmmds=search) - $22
 
 * VTX 
     * [Furious FPV OSD/VTX combo](http://furiousfpv.com/product_info.php?cPath=28&products_id=437) - $35
