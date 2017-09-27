@@ -1,7 +1,10 @@
 Getting into drone racing can be very overwhelming. There are a ton of parts out there and most are crap. Getting the right build takes a lot of trial and error. Below is information we've acquired through our tinywhoop adventure. 
 
 ## This is too confusing just give me a parts list
-Currently we are flying Wil's Whoop build. 
+Currently we are flying Wil's Whoop build. For someone just starting out we suggest the following modifications,
+
+* Motors:  [Micro Motor Warehouse 0615 Faster](https://micro-motor-warehouse.com/collections/all-motors/products/cl-0615-17)
+
 ## OK but I want more options
 
 There are a few parts you *must* have when building your own drone. Through our experience we haven't seen any other better options. 
@@ -14,9 +17,12 @@ There are a few parts you *must* have when building your own drone. Through our 
 ### Motor-Battery-Prop combinations
 Read [this](https://micro-motor-warehouse.com/collections/tinywhoop) from Micro Motor House on which motors to choose for what type of flying your want.
 
+or [BetaFPV](https://www.amazon.com/gp/product/B072FW3PV4/ref=oh_aui_detailpage_o02_s01?ie=UTF8&psc=1)
+    
+    **[Note]** While the BetaFPV is cheaper than the Stingray, it's much more difficult to attach to the Cockroach frame. You can  attach it with the small screws that hold the Whoop FC onto the frame, but I thought it was easier to poke holes in it and use zip ties to hold it onto the frame.
 
-## What should my first build be?
-We recommend the build below except slower motors,
+   **[Note]** We plan to soon be able to make our own canopies in a future workshop
+
 
 
 # Wil's Whoop Build 
@@ -30,12 +36,7 @@ This build has been tested and known to work well.
 * Power cable: [JST PH-2.0](https://micro-motor-warehouse.com/products/jst-ph-2-0-pigtail) - $2
 * Props: [BetaFPV 3-blade](https://www.amazon.com/gp/product/B06XNMTBVJ/ref=oh_aui_search_detailpage?ie=UTF8&psc=1) - $8
 * Camera/VTX: [Crazypony split camera/vtx](https://www.amazon.com/gp/product/B072L21RPL/ref=oh_aui_search_detailpage?ie=UTF8&psc=1) Select Size: 14mm*12mm, the picture should be of the camera and VTX separated. - $23
-* Canopy: [Stingray](https://www.tinywhoop.com/collections/canopies/products/copy-of-stingray-skin-color-canopies) or [BetaFPV](https://www.amazon.com/gp/product/B072FW3PV4/ref=oh_aui_detailpage_o02_s01?ie=UTF8&psc=1)
-    
-    **[Note]** While the BetaFPV is cheaper than the Stingray, it's much more difficult to attach to the Cockroach frame. You can  attach it with the small screws that hold the Whoop FC onto the frame, but I thought it was easier to poke holes in it and use zip ties to hold it onto the frame.
-
-   **[Note]** We plan to soon be able to make our own canopies in a future workshop
-
+* Canopy: [Stingray](https://www.tinywhoop.com/collections/canopies/products/copy-of-stingray-skin-color-canopies) 
 ## Printable (see below)
 * Camera Mount: [Wil's BeeSnapMount](https://github.com/bostondroneracing/camera-mounts/blob/master/build/bee-camera-mount_2060-v2.stl)
 * VTX: [Wil's Crazypony VTX Mount]()
