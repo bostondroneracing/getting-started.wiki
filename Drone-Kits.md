@@ -11,6 +11,7 @@ Yes but some of these have not been tested by us.
 
 * Flight controller: [BetaFPV Evo](https://betafpv.com/products/f3-brushed-fc) - $30
 * Flight controller: [BetaFPV + OSD](https://betafpv.com/collections/tiny-whoop/products/f3-brushed-flight-controller-frsky-rx-osd) This is the upgrade to the Evo and has OSD!- $40
+* Motors: [NeeBeeDrone Black Edition](https://newbeedrone.com/collections/beeductrix-inductrix/products/bee-dynamic-rotor-black-edition-6x15mm-brushed-motor-set) We used the gold edition motors and they worked well - $12
 * Canopies: [BetaFPV](https://www.amazon.com/gp/product/B072FW3PV4/ref=oh_aui_detailpage_o02_s01?ie=UTF8&psc=1)
     
     **[Note]** While the BetaFPV is cheaper than the Stingray, it's much more difficult to attach to the Cockroach frame. You can  attach it with the small screws that hold the Whoop FC onto the frame, but I thought it was easier to poke holes in it and use zip ties to hold it onto the frame.
