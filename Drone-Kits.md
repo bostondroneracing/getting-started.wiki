@@ -37,11 +37,13 @@ This build has been tested and known to work well.
 * Props: [BetaFPV 3-blade](https://www.amazon.com/gp/product/B06XNMTBVJ/ref=oh_aui_search_detailpage?ie=UTF8&psc=1) - $8
 * Camera/VTX: [Crazypony split camera/vtx](https://www.amazon.com/gp/product/B072L21RPL/ref=oh_aui_search_detailpage?ie=UTF8&psc=1) Select Size: 14mm*12mm, the picture should be of the camera and VTX separated. - $23
 * Canopy: [Stingray](https://www.tinywhoop.com/collections/canopies/products/copy-of-stingray-skin-color-canopies) - $8
+* Carbon fiber brace: BetaFPV https://www.amazon.com/gp/product/B06Y2D7QZX/ref=oh_aui_search_detailpage?ie=UTF8&psc=1
+
+Total: $108 excluding batteries
+
 ## Printable (see below)
 * Camera Mount: [Wil's BeeSnapMount](https://github.com/bostondroneracing/camera-mounts/blob/master/build/bee-camera-mount_2060-v2.stl)
 * VTX: [Wil's Crazypony VTX Mount]()
 
-Total: $108 excluding batteries
-## Optional
-* Carbon fiber brace: BetaFPV https://www.amazon.com/gp/product/B06Y2D7QZX/ref=oh_aui_search_detailpage?ie=UTF8&psc=1
+
 
