@@ -3,7 +3,7 @@ Getting into drone racing can be very overwhelming. There are a ton of parts out
 ## This is too confusing just give me a parts list
 Currently we are flying Wil's Whoop build. For someone just starting out we suggest the following modifications,
 
-* Motors:  [Micro Motor Warehouse 0615 Faster](https://micro-motor-warehouse.com/collections/all-motors/products/cl-0615-17)
+* Motors:  [Micro Motor Warehouse 0615 Faster](https://micro-motor-warehouse.com/collections/all-motors/products/cl-0615-17) - $23
 
 ## OK but I want more options
 
@@ -17,7 +17,7 @@ There are a few parts you *must* have when building your own drone. Through our 
 ### Motor-Battery-Prop combinations
 Read [this](https://micro-motor-warehouse.com/collections/tinywhoop) from Micro Motor House on which motors to choose for what type of flying your want.
 
-or [BetaFPV](https://www.amazon.com/gp/product/B072FW3PV4/ref=oh_aui_detailpage_o02_s01?ie=UTF8&psc=1)
+* Canopies: [BetaFPV](https://www.amazon.com/gp/product/B072FW3PV4/ref=oh_aui_detailpage_o02_s01?ie=UTF8&psc=1)
     
     **[Note]** While the BetaFPV is cheaper than the Stingray, it's much more difficult to attach to the Cockroach frame. You can  attach it with the small screws that hold the Whoop FC onto the frame, but I thought it was easier to poke holes in it and use zip ties to hold it onto the frame.
 
