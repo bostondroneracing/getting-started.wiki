@@ -30,7 +30,7 @@ This build has been tested and known to work well.
 * Power cable: [JST PH-2.0](https://micro-motor-warehouse.com/products/jst-ph-2-0-pigtail) - $2
 * Props: [BetaFPV 3-blade](https://www.amazon.com/gp/product/B06XNMTBVJ/ref=oh_aui_search_detailpage?ie=UTF8&psc=1) - $8
 * Camera/VTX: [Crazypony split camera/vtx](https://www.amazon.com/gp/product/B072L21RPL/ref=oh_aui_search_detailpage?ie=UTF8&psc=1) Select Size: 14mm*12mm, the picture should be of the camera and VTX separated. - $23
-* Canopy: [Stingray](https://www.tinywhoop.com/collections/canopies/products/copy-of-stingray-skin-color-canopies) [BetaFPV](https://www.amazon.com/gp/product/B072FW3PV4/ref=oh_aui_detailpage_o02_s01?ie=UTF8&psc=1)
+* Canopy: [Stingray](https://www.tinywhoop.com/collections/canopies/products/copy-of-stingray-skin-color-canopies) or [BetaFPV](https://www.amazon.com/gp/product/B072FW3PV4/ref=oh_aui_detailpage_o02_s01?ie=UTF8&psc=1)
     
     **[Note]** While the BetaFPV is cheaper than the Stingray, it's much more difficult to attach to the Cockroach frame. You can  attach it with the small screws that hold the Whoop FC onto the frame, but I thought it was easier to poke holes in it and use zip ties to hold it onto the frame.
 
