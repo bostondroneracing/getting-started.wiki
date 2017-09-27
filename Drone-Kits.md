@@ -18,6 +18,7 @@ Yes but some of these have not been tested by us.
 
    **[Note]** We plan to soon be able to make our own canopies in a future workshop
 
+* Motors + Batteries + Power cable: [NewBeeDrone Power pack](https://newbeedrone.com/collections/beeductrix-inductrix/products/black-power-pack) - $26
 ## I want to pick out my own stuff!
 
 Awesome, there are a few parts you *must* have when building your own drone. Through our experience we haven't seen any other better options. 
