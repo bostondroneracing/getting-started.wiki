@@ -1,3 +1,5 @@
+Getting into drone racing can be very overwhelming. There are a ton of parts out there and most are crap. Getting the right build takes a lot of trial and error. Below is information we've acquired through our tinywhoop adventure. 
+
 There are a few parts you *must* have when building your own drone. Through our experience we haven't seen any other better options. 
 
 * Frame: [NewBeedrone Cockroach Frame](https://newbeedrone.com/products/cockroach-super-durable-frame)
