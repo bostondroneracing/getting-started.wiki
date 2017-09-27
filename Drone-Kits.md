@@ -65,6 +65,6 @@ Total: $117 excluding batteries
     * [Furious FPV ESC](http://furiousfpv.com/product_info.php?cPath=27&products_id=491) - $24
 
 * Motors 
-    * [Racerstar Racing Edition 1103 BR1103B 8000KV 1-3S Brushless Motor ](https://www.banggood.com/4X-Racerstar-Racing-Edition-1103-BR1103B-8000KV-1-3S-Brushless-Motor-Black-For-50-80-100-Mini-Frame-p-1133950.html?rmmds=search)
+    * [Racerstar Racing Edition 1103 BR1103B 8000KV 1-3S Brushless Motor ](https://www.banggood.com/4X-Racerstar-Racing-Edition-1103-BR1103B-8000KV-1-3S-Brushless-Motor-Black-For-50-80-100-Mini-Frame-p-1133950.html?rmmds=search) - $32
 
 * Frame
