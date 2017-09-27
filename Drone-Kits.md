@@ -21,9 +21,7 @@ Awesome, there are a few parts you *must* have when building your own drone. Thr
 * Power cable: [JST PH-2.0](https://micro-motor-warehouse.com/products/jst-ph-2-0-pigtail)
 * Batteries: High voltage (HV) LiPo batteries 
 * FC Betaflight compatible
-
-### Motor-Battery-Prop combinations
-Read [this](https://micro-motor-warehouse.com/collections/tinywhoop) from Micro Motor House on which motors to choose for what type of flying your want.
+* Motors: For an overview on Motor-Battery-Prop combinations read [this](https://micro-motor-warehouse.com/collections/tinywhoop) from Micro Motor House on which motors to choose for what type of flying your want.
 
 
 
