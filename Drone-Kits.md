@@ -55,4 +55,5 @@ Total: $117 excluding batteries
 # Pepperf1sh
 
 * Flight controllers
-[Racerstar F3D8 16X16mm Micro F3 Flight Control Board Built-in 8CH SBUS Receiver for Frsky X9D Plus](https://www.banggood.com/Racerstar-F3D8-16X16mm-Micro-F3-Flight-Control-Board-Built-in-8CH-SUBS-Receiver-for-Frsky-X9D-Plus-p-1136734.html?rmmds=search)
+    [Racerstar F3D8 16X16mm Micro F3 Flight Control Board Built-in 8CH SBUS Receiver for Frsky X9D Plus](https://www.banggood.com/Racerstar-F3D8-16X16mm-Micro-F3-Flight-Control-Board-Built-in-8CH-SUBS-Receiver-for-Frsky-X9D-Plus-p-1136734.html?rmmds=search)
+    [Furious FPV Racewhoop Smallest Brushless FC](http://furiousfpv.com/product_info.php?products_id=205)
