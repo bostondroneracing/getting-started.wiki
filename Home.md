@@ -2,7 +2,7 @@ For information on anything drone related read [Oscar Liang](https://oscarliang.
 
 What you need to get started:
 
-* [Tinywhoop class](https://www.multigp.com/class-specifications/)  FPV racing drone
+* [Tinywhoop class](https://www.multigp.com/class-specifications/)  FPV racing drone, check out our parts list [here](https://github.com/bostondroneracing/getting-started/wiki/Drone-Kits).
 * Radio Control
     * The [Taranis-Q-X7](https://www.banggood.com/FrSky-ACCST-Taranis-Q-X7-2_4GHz-16CH-Transmitter-White-Black-p-1112717.html) is by far the best bet for your money hands down.
 * FPV Goggles
