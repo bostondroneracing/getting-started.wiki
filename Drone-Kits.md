@@ -1,5 +1,9 @@
 Getting into drone racing can be very overwhelming. There are a ton of parts out there and most are crap. Getting the right build takes a lot of trial and error. Below is information we've acquired through our tinywhoop adventure. 
 
+## This is too confusing just give me a parts list
+Currently we are flying Wil's Whoop build. 
+## OK but I want more options
+
 There are a few parts you *must* have when building your own drone. Through our experience we haven't seen any other better options. 
 
 * Frame: [NewBeedrone Cockroach Frame](https://newbeedrone.com/products/cockroach-super-durable-frame)
@@ -10,7 +14,6 @@ There are a few parts you *must* have when building your own drone. Through our 
 ### Motor-Battery-Prop combinations
 Read [this](https://micro-motor-warehouse.com/collections/tinywhoop) from Micro Motor House on which motors to choose for what type of flying your want.
 
-Below is the build we are currently flying.
 
 ## What should my first build be?
 We recommend the build below except slower motors,
