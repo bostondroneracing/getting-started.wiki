@@ -54,6 +54,7 @@ Total: $117 excluding batteries
 
 # Pepperf1sh
 
+
 * Flight controllers
     * [Racerstar F3D8 16X16mm Micro F3 Flight Control Board Built-in 8CH SBUS Receiver for Frsky X9D Plus](https://www.banggood.com/Racerstar-F3D8-16X16mm-Micro-F3-Flight-Control-Board-Built-in-8CH-SUBS-Receiver-for-Frsky-X9D-Plus-p-1136734.html?rmmds=search) - $16 [buzz support][1S]
     * [Furious FPV Racewhoop Smallest Brushless FC](http://furiousfpv.com/product_info.php?products_id=205) - $35 [buzz support] [1S] [2S]
@@ -61,6 +62,10 @@ Total: $117 excluding batteries
 
 * VTX 
     * [Furious FPV OSD/VTX combo](http://furiousfpv.com/product_info.php?cPath=28&products_id=437) - $35
+
+* Camera
+    * [Tiny 1.2g Camera](https://us.banggood.com/Wholesale-Warehouse-1_2g-Super-Light-1000TVL-14-CMOS-2_8mm-Lens-FOV170-Degree-Mini-FPV-Camera-wp-Usa-1110381.html?rmmds=myorder) - $15
+      You can find several variations of this camera around Banggood at a cheaper price or different resolution (given by TVL). This is nice because it ships from a US warehouse.
 
 * ESC 
     * [Furious FPV ESC](http://furiousfpv.com/product_info.php?cPath=27&products_id=491) - $24
