@@ -54,23 +54,28 @@ Total: $117 excluding batteries
 
 # Pepperf1sh
 
+[The world's lightest fpv brushless quadcopter](http://fishpepper.de/projects/pepperf1sh/). This project aimed to construct the lightest 1S brushless quadcopter ever seen, but has since evolved to include a more powerful 2S quad. If you love flying the TinyWhoop, you'll notice that brushed motors die after a few hours of flight time. Therefore, we're interested in building a brushless quad we can consistently fly without always buying new motors.
 
 * Flight controllers
     * [Racerstar F3D8 16X16mm Micro F3 Flight Control Board Built-in 8CH SBUS Receiver for Frsky X9D Plus](https://www.banggood.com/Racerstar-F3D8-16X16mm-Micro-F3-Flight-Control-Board-Built-in-8CH-SUBS-Receiver-for-Frsky-X9D-Plus-p-1136734.html?rmmds=search) - $16 [buzz support][1S]
     * [Furious FPV Racewhoop Smallest Brushless FC](http://furiousfpv.com/product_info.php?products_id=205) - $35 [buzz support] [1S] [2S]
     
-
 * VTX 
     * [Furious FPV OSD/VTX combo](http://furiousfpv.com/product_info.php?cPath=28&products_id=437) - $35
+    * [AIO Camera/VTX](https://www.banggood.com/Super-Mini-Light-AIO-5_8G-48CH-200mW-VTX-520TVL-14-Cmos-FPV-Camera-PALNTSC-for-QX90-QX95-p-1095683.html?p=V9061370462720140842) - $22
+      If you're not interested in the OSD/VTX combination, you can use an all in one camera just fine.
 
 * Camera
     * [Tiny 1.2g Camera](https://us.banggood.com/Wholesale-Warehouse-1_2g-Super-Light-1000TVL-14-CMOS-2_8mm-Lens-FOV170-Degree-Mini-FPV-Camera-wp-Usa-1110381.html?rmmds=myorder) - $15
       You can find several variations of this camera around Banggood at a cheaper price or different resolution (given by TVL). This is nice because it ships from a US warehouse.
 
 * ESC 
-    * [Furious FPV ESC](http://furiousfpv.com/product_info.php?cPath=27&products_id=491) - $24
+    * [Racerstar 4A ESC](https://www.banggood.com/Only-2g-16x16mm-Racerstar-Star4-4A-1S-Blheli_S-4-in-1-Brushless-ESC-D-Shot-Ready-for-Racing-Drone-p-1135544.html?p=V9061370462720140842)[1S] - $19
+    * [Furious FPV ESC](http://furiousfpv.com/product_info.php?cPath=27&products_id=491)[2S] - $24
 
-* Motors 
-    * [Racerstar Racing Edition 1103 BR1103B 8000KV 1-3S Brushless Motor ](https://www.banggood.com/4X-Racerstar-Racing-Edition-1103-BR1103B-8000KV-1-3S-Brushless-Motor-Black-For-50-80-100-Mini-Frame-p-1133950.html?rmmds=search) - $32
+* Motors
+    * [Racerstar Racing Edition 1103 BR1103B 8000KV 1-3S Brushless Motor](https://www.banggood.com/4X-Racerstar-Racing-Edition-1103-BR1103B-8000KV-1-3S-Brushless-Motor-Black-For-50-80-100-Mini-Frame-p-1133950.html?rmmds=search) - $32
 
 * Frame
+    * [83mm Pepperf11sh Frame](https://armattanproductions.com/pages/product_details/10197) - $4.95
+      Note, this is the latest frame designed for the 1103 motors.
