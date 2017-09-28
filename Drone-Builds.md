@@ -82,3 +82,7 @@ Total: $117 excluding batteries
     * [83mm Pepperf11sh Frame](https://armattanproductions.com/pages/product_details/10197) - $4.95
       
       Note, this is the latest frame designed for the 1103 motors.
+* Propellers
+
+* Buzzers
+    * [Active 5V Buzzer](https://www.banggood.com/5-Pcs-5V-Electromagnetic-Active-Buzzer-Continuous-Beep-Continuously-p-1035626.html?p=OY2106728901201408U4) - $5
