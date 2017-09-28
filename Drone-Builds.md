@@ -1,7 +1,7 @@
 Getting into drone racing can be very overwhelming. There are a ton of parts out there and most are crap. Getting the right build takes a lot of trial and error. Below is information we've acquired through our tinywhoop adventure. 
 
 ## This is too confusing just give me a parts list
-Currently we are flying variations of Wil's Whoop build.  Its possible to do a build for cheaper using some of the alternatives listed below, which are all from reputable manufacturers however we can't speak for them personally.  For someone just starting out we suggest the following modifications,
+Currently we are flying variations of Wil's Whoop build.  Its possible to do a build for cheaper using some of the alternatives listed below, which are all from reputable manufacturers however we can't speak for them personally.  For someone just starting out we suggest the following modifications to Wil's Whoop build,
 
 * Swap Insane motors for  [Micro Motor Warehouse 0615 Faster](https://micro-motor-warehouse.com/collections/all-motors/products/cl-0615-17) - $23
 * Exclude carbon fiber brace
