@@ -47,7 +47,7 @@ This build has been tested and known to work well. The FC is a bit outdated and 
 
 Total: $117 excluding batteries
 
-## Printable (see below)
+## Printable 
 * Camera Mount: [Wil's BeeSnapMount](https://github.com/bostondroneracing/camera-mounts/blob/master/build/bee-camera-mount_2060-v2.stl)
 * VTX: [Wil's Crazypony VTX Mount]()
 
