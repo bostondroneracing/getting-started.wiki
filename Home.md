@@ -1,4 +1,6 @@
-For information on anything drone related read [Oscar Liang](https://oscarliang.com/tag/beginners) he has everything from tutorials to reviews. Also the TinyWhoop [subreddit](https://www.reddit.com/r/TinyWhoop/) has a lot of good information.
+For information on anything drone related read [Oscar Liang](https://oscarliang.com/tag/beginners) he has everything from tutorials to reviews. Also the TinyWhoop [subreddit](https://www.reddit.com/r/TinyWhoop/) has a lot of good information. 
+
+Not sure you want to commit? The [Eachine E010](https://www.amazon.com/dp/B01KHV5O1G/ref=cm_sw_r_cp_apa_CzWZzbV1Z6PBB) is only $20 and comes with a radio. The parts are compatible with a Tiny Whoop so you can upgrade it to FPV if you want to get more serious.
 
 What you need to get started:
 
