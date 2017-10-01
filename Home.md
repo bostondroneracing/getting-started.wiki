@@ -6,7 +6,7 @@ What you need to get started:
 
 * [Tinywhoop class](https://www.multigp.com/class-specifications/)  FPV racing drone, check out our parts list [here](https://github.com/bostondroneracing/getting-started/wiki/Drone-Kits).
 * Radio Control
-    * The [Taranis-Q-X7](https://www.banggood.com/FrSky-ACCST-Taranis-Q-X7-2_4GHz-16CH-Transmitter-White-Black-p-1112717.html) is by far the best bet for your money hands down.
+    * The [Taranis-Q-X7](https://www.banggood.com/FrSky-ACCST-Taranis-Q-X7-2_4GHz-16CH-Transmitter-White-Black-p-1112717.html) is by far the best bet for your money. Also is based on OpenTX, an open source firmware for radios.
 * FPV Goggles
     * We have good experience with the [FXT MARVEL VISION](https://www.tinywhoop.com/collections/fpv-gear/products/fxt-marvel-vision-2-in-1-32ch-5-8ghz-fpv-goggles-screen?variant=23752591617)
     * Oscar also has a review of a bunch of goggles [here](https://oscarliang.com/fpv-goggles-review-fatshark-skyzone/)
