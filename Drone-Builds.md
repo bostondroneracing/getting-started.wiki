@@ -56,6 +56,8 @@ Total: $117 excluding batteries
 
 [The world's lightest fpv brushless quadcopter](http://fishpepper.de/projects/pepperf1sh/). This project aimed to construct the lightest 1S brushless quadcopter ever seen, but has since evolved to include a more powerful 2S quad. If you love flying the TinyWhoop, you'll notice that brushed motors die after a few hours of flight time. If you fly a lot, it makes sense to turn your daily flyer into a small brushless.
 
+Post on suppliers [here](http://fishpepper.de/2017/05/09/tinyfish-fc-tinypepper-esc-where-to-buy/).
+
 * Flight controllers
     * [Racerstar F3D8 16X16mm Micro F3 Flight Control Board Built-in 8CH SBUS Receiver for Frsky X9D Plus](https://www.banggood.com/Racerstar-F3D8-16X16mm-Micro-F3-Flight-Control-Board-Built-in-8CH-SUBS-Receiver-for-Frsky-X9D-Plus-p-1136734.html?rmmds=search) - $16 [buzz support][1S]
     * [Furious FPV Racewhoop Smallest Brushless FC](http://furiousfpv.com/product_info.php?products_id=205) - $35 [buzz support] [1S] [2S]
