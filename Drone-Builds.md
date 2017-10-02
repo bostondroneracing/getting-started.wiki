@@ -66,7 +66,7 @@ Post on suppliers [here](http://fishpepper.de/2017/05/09/tinyfish-fc-tinypepper-
     * [Furious FPV OSD/VTX combo](http://furiousfpv.com/product_info.php?cPath=28&products_id=437) - $35
     * [AIO Camera/VTX](https://www.banggood.com/Super-Mini-Light-AIO-5_8G-48CH-200mW-VTX-520TVL-14-Cmos-FPV-Camera-PALNTSC-for-QX90-QX95-p-1095683.html?p=V9061370462720140842) - $22
       
-      If you're not interested in the OSD/VTX combination, you can use an all in one camera just fine.
+      If you're not interested in the OSD/VTX combination, you can use an all in one camera just fine. That being said, once you modify all your quad's settings using an OSD menu controlled with your transmitter, you don't want to go back to remembering how many seconds you have to hold a button in order to change your video frequency.
 
 * Camera
     * [Tiny 1.2g Camera](https://us.banggood.com/Wholesale-Warehouse-1_2g-Super-Light-1000TVL-14-CMOS-2_8mm-Lens-FOV170-Degree-Mini-FPV-Camera-wp-Usa-1110381.html?rmmds=myorder) - $15
@@ -85,6 +85,16 @@ Post on suppliers [here](http://fishpepper.de/2017/05/09/tinyfish-fc-tinypepper-
       
       Note, this is the latest frame designed for the 1103 motors.
 * Propellers
+    * [Ladybird Propellers](https://www.banggood.com/JJRC-1000A-RC-Quadcopter-Part-Propellers-1000A06-p-928073.html?p=V9061370462720140842) - $1.45
+      
+      The propellers recommended for the pepperfish build.
+
+    * [FleekProp](http://furiousfpv.com/product_info.php?cPath=41&products_id=503) - $2.99
+      
+      Much cooler looking props, and very fun to fly with.
 
 * Buzzers
     * [Active 5V Buzzer](https://www.banggood.com/5-Pcs-5V-Electromagnetic-Active-Buzzer-Continuous-Beep-Continuously-p-1035626.html?p=OY2106728901201408U4) - $5
+
+* Receivers
+    * [FrSky Micro](https://www.getfpv.com/frsky-xm-receiver.html?gclid=Cj0KCQjwpMLOBRC9ARIsAPiGeZCvZAvmx3ow1Ew4Hnqies5m1T3odRsdeDf4saPmWTo3RqpjeqTMCUMaAgWyEALw_wcB) - $10
