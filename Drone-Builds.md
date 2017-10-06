@@ -9,8 +9,11 @@ Currently we are flying variations of Wil's Whoop build.  Its possible to do a b
 ## Are there any other alternatives?
 Yes but some of these have not been tested by us.
 
-* Flight controller: [BetaFPV Evo](https://betafpv.com/products/f3-brushed-fc) - $30
-* Flight controller: [BetaFPV + OSD](https://betafpv.com/collections/tiny-whoop/products/f3-brushed-flight-controller-frsky-rx-osd) This is the upgrade to the Evo and has OSD!- $40
+* Flight controller: 
+    * [BetaFPV Evo](https://betafpv.com/products/f3-brushed-fc) - $30
+    * [BetaFPV + OSD](https://betafpv.com/collections/tiny-whoop/products/f3-brushed-flight-controller-frsky-rx-osd) This is the upgrade to the Evo and has OSD!- $40
+* Cameras:
+    * [AKK Split OSD ready](https://www.amazon.com/gp/product/B073WV3HLS/ref=ox_sc_act_title_7?smid=ADP3MHCS3NLR7&psc=1) - 19$
 * Motors: [NeeBeeDrone Black Edition](https://newbeedrone.com/collections/beeductrix-inductrix/products/bee-dynamic-rotor-black-edition-6x15mm-brushed-motor-set) We used the gold edition motors and they worked well - $12
 * Canopies: [BetaFPV](https://www.amazon.com/gp/product/B072FW3PV4/ref=oh_aui_detailpage_o02_s01?ie=UTF8&psc=1)
     
