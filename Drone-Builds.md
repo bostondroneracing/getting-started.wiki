@@ -4,7 +4,7 @@ Getting into drone racing can be very overwhelming. There are a ton of parts out
 Currently we are flying variations of Wil's Whoop build.  Its possible to do a build for cheaper using some of the alternatives listed below, which are all from reputable manufacturers however we can't speak for them personally.  For someone just starting out we suggest the following modifications to Wil's Whoop build,
 
 * Swap Insane motors for  [Micro Motor Warehouse 0615 Faster](https://micro-motor-warehouse.com/collections/all-motors/products/cl-0615-17) - $23
-* Exclude carbon fiber brace
+* Optionally exclude carbon fiber brace to reduce cost
 
 ## Are there any other alternatives?
 Yes but some of these have not been tested by us.
