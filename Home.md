@@ -8,7 +8,7 @@ What you need to get started:
 * Radio Control
     * The [Taranis-Q-X7](https://www.banggood.com/FrSky-ACCST-Taranis-Q-X7-2_4GHz-16CH-Transmitter-White-Black-p-1112717.html) is by far the best bet for your money. Also is based on OpenTX, an open source firmware for radios.
 * FPV Goggles
-    * We have good experience with the [FXT MARVEL VISION](https://www.tinywhoop.com/collections/fpv-gear/products/fxt-marvel-vision-2-in-1-32ch-5-8ghz-fpv-goggles-screen?variant=23752591617)
+    * We have good experience with the [FXT MARVEL VISION](https://www.amazon.com/gp/product/B01HGAZTJI/ref=oh_aui_detailpage_o01_s01?ie=UTF8&th=1)
     * Oscar also has a review of a bunch of goggles [here](https://oscarliang.com/fpv-goggles-review-fatshark-skyzone/)
 * Charger
     * Make sure it can charge HV LiPo batteries like this [one](https://www.amazon.com/gp/product/B00T3RKONE/ref=oh_aui_search_detailpage?ie=UTF8&psc=1) make sure you have a power cable for it, if you dont have one lying around you can use [here](https://www.amazon.com/gp/product/B01FLQDU8G/ref=oh_aui_search_detailpage?ie=UTF8&psc=1) is one you can buy.
