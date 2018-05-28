@@ -94,7 +94,7 @@ Post on suppliers [here](http://fishpepper.de/2017/05/09/tinyfish-fc-tinypepper-
 
     * [FleekProp](http://furiousfpv.com/product_info.php?cPath=41&products_id=503) - $2.99
       
-      Much cooler looking props, and very fun to fly with.
+      Much cooler looking props, and very fun to fly with. They don't seem to work as well for larger builds (>100mm) 
 
 * Buzzers
     * [Active 5V Buzzer](https://www.banggood.com/5-Pcs-5V-Electromagnetic-Active-Buzzer-Continuous-Beep-Continuously-p-1035626.html?p=OY2106728901201408U4) - $5
