@@ -3,8 +3,8 @@ For information on anything drone related read [Oscar Liang](https://oscarliang.
 Not sure you want to commit? The [Eachine E010](https://www.amazon.com/dp/B01KHV5O1G/ref=cm_sw_r_cp_apa_CzWZzbV1Z6PBB) is only $20 and comes with a radio. The parts are compatible with a Tiny Whoop so you can upgrade it to FPV if you want to get more serious.
 
 What you need to get started:
-![](https://photos.google.com/share/AF1QipMHotGLumwsKOVQRgsn3q5cFDirOQdGz7p5jsnL0t8kL68TMtYpNwUaBz0s87syxw/photo/AF1QipPVFhYphJyx24wkUPvbjKsD9CTq2i_OBpvFhTvU?key=ZkYtOGh0TXVLbzdXSUZobkhlcG1qRE53YnNxZWVR)
-# Quadcopter
+![](https://github.com/bostondroneracing/getting-started/blob/master/GettingStartedItems.JPG)
+# Quadcopter and Camera
 * [Tinywhoop class](https://www.multigp.com/class-specifications/)  FPV racing drone, check out our parts list [here](https://github.com/bostondroneracing/getting-started/wiki/Drone-Kits).
 # Transmitter (Radio Controller)
 * The [Taranis-Q-X7](https://www.banggood.com/FrSky-ACCST-Taranis-Q-X7-2_4GHz-16CH-Transmitter-White-Black-p-1112717.html) is by far the best bet for your money. Also is based on OpenTX, an open source firmware for radios.
